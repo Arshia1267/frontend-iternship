@@ -1,0 +1,14 @@
+p { color: blue; }
+.note {color:green}
+#intro {color: red;}
+section p {background-color: yellow;}
+section > p {background-color: green;}
+button:hover{
+    background-color: green;
+}
+button:focus {
+    outline: 3px solid blue;
+}
+li:nth-child(2) {
+  background-color: lightgreen;
+}
