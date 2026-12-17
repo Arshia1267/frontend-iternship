@@ -1,0 +1,19 @@
+#title {
+    color: red;
+}
+
+ #title.text {
+    color: blue;
+}
+
+p#title.text {
+    color: green;
+}
+.parent {
+    color: blue;
+    font-family: tahoma;
+    font-size: 20px;
+    margin: 30px;
+    padding: 20px;
+    border: 2px solid red;
+}
